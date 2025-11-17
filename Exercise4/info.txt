@@ -1,0 +1,22 @@
+Alice BTC:
+Private key: cRTeUJt3eZgaS3iSuMtJyL7wcKDxUXRe9MjMBosN7EpoLTBn4cPM
+Address: mwes4NK7RvTFrHXFKcEx6Lt5jdApEkKLm6
+
+a7e93ddf87a7bf03baa974f8b51301934a3e9b0b1e0402708be3ff96e2b59e47
+"hash": "7fd00ad2ca7bde7f81f60fe36daabf4e17d4bc67c67cae0808435609a1dad555", 10份，一份0.0001
+
+
+
+
+BOB BTC:
+Private key: cNGwm7baLQABSfrFHR4FhgdLdT1UweWBvqJyVw7i6TxQ2MRG5RAL
+Address: mvGtxgGc1YPC6NH1wiQmqWYppiDqKWuzRx
+
+
+
+
+Alice BCY：
+private：2c42c4c48431102eed67210095e31bf27d2574addced571bccd48433b3b544a6
+public：03b9146b2c06a1e7f0b361217a143b1936c79dc56a80869ff585bc02565dda9423
+address：C14h3MAeg427ZPf1a5nKoYG46ZaFuMrHLL
+tx_ref：185411fffb201b9bca6d9e594a0090ce8224a3be817ba560484445aed10448cf
